@@ -188,7 +188,7 @@
           data-testid="lang-progress"
           x="248.42000000000002"
           y="0"
-          width="11.58"
+          width="11.59"
           height="8"
           fill="#b07219"
         />
@@ -234,7 +234,7 @@
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#b07219" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Java 0.63%
+        Java 0.64%
       </text>
     </g>
   </g></g>
